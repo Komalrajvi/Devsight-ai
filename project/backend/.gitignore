@@ -1,0 +1,21 @@
+# Dependencies
+node_modules
+
+# Environment variables — never commit real secrets
+.env
+.env.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+
+# Misc
+*.tgz
+.cache
