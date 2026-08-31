@@ -29,7 +29,7 @@ export default function Footer() {
         ))}
       </div>
       <div className="border-t border-hair py-6 text-center text-xs text-faint font-mono">
-        © {new Date().getFullYear()} DevInsight AI. Built for developers.
+        © {new Date().getFullYear()} DevInsight AI. Built for developer.
       </div>
     </footer>
   );
